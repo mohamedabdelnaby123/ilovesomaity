@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كل سنة وانتي طيبة يا سوميتي 2027</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:#fbf4f7;color:#2a2233;font-family:Arial, Helvetica, sans-serif;line-height:1.7;padding:16px;max-width:760px;margin:0 auto}
+.ny-hero{position:relative;overflow:hidden;border-radius:24px;background:linear-gradient(180deg,#0b1026 0%,#1b1140 60%,#3b1d5a 100%);color:#fff;text-align:center;padding:64px 24px 56px;margin-bottom:24px}
+.ny-hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.ny-hero-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:16px}
+.ny-year{font-size:72px;line-height:1;font-weight:800;background:linear-gradient(180deg,#ffe9a8,#ffb84d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ny-hero-title{font-size:22px;font-weight:600;margin:0}
+.ny-hero-sub{font-size:14px;color:#e9defc;margin:0}
+.ny-open{margin-top:8px;border:0;cursor:pointer;font:inherit;font-weight:600;font-size:16px;color:#3b1d5a;background:linear-gradient(180deg,#ffe9a8,#ffc65c);padding:14px 32px;border-radius:999px;box-shadow:0 6px 24px rgba(255,190,80,.45);min-height:48px}
+.ny-open:active{transform:scale(.97)}
+#content{display:none}
+h1{font-size:26px;margin:8px 0 4px}
+h2{font-size:20px;margin:28px 0 12px;color:#8a2a55}
+.fact{color:#b03060;font-weight:600;margin:0}
+.ny-count{display:flex;flex-wrap:wrap;gap:10px}
+.ny-cell{flex:1 1 88px;background:linear-gradient(180deg,#fff7fb,#fdeef6);border:1px solid #f5d9e8;border-radius:16px;text-align:center;padding:14px 6px}
+.ny-cell b{display:block;font-size:30px;font-weight:800;color:#b03060}
+.ny-cell span{font-size:13px;color:#6b5a70}
+.ny-cards{display:grid;gap:12px}
+@media(min-width:700px){.ny-cards{grid-template-columns:1fr 1fr}}
+.ny-card{
+  border:1px solid #ecd9e3;
+  border-radius:16px;
+  padding:16px;
+  background:#fff}
+.ny-card .t{font-weight:600;margin:0 0 6px}
+.ny-card p{margin:0;color:#5a4a60}
+.photo{text-align:center}
+.photo img{max-width:100%;border-radius:16px}
+.cap{color:#6b5a70;font-size:14px;text-align:center}
+.ny-music{display:flex;justify-content:center;margin:20px 0 0}
+.ny-music button{border:1px solid #ecd9e3;background:#fff;font:inherit;cursor:pointer;border-radius:999px;padding:10px 20px;min-height:44px}
+.closing{text-align:center;font-size:18px;margin:28px 0 12px;color:#8a2a55}
+</style>
+</head>
+<body>
+
+<div class="ny-hero">
+  <canvas id="fw" aria-hidden="true"></canvas>
+  <div class="ny-hero-inner">
+    <div class="ny-year">٢٠٢٧</div>
+    <p class="ny-hero-title">كل سنة وانتي طيبة يا سوميتي 🎆</p>
+    <p class="ny-hero-sub">كل سنه وانتي معايا ومنوره حياتي</p>
+    <button type="button" class="ny-open" id="openBtn">سوما دوسي هنا 👇</button>
+    <p class="ny-hero-sub" id="afterOpen" style="display:none">بعشقكككككككك يسوميتيييييييييييي✨</p>
+  </div>
+</div>
+
+<div id="content">
+  <h1>سنة جديدة علينا</h1>
+  <p class="fact">من ٦ مارس ٢٠٢٦</p>
+  <p>سوما احنا نعرف بعض من اكتر م سنه بس كلامنا الحقيقي بدا يوم 6 مارس 2026</p>
+
+  <h2>بقالنا مع بعض</h2>
+  <div class="ny-count">
+    <div class="ny-cell"><b id="c-mo">٠</b><span>شهر</span></div>
+    <div class="ny-cell"><b id="c-d">٠</b><span>يوم</span></div>
+    <div class="ny-cell"><b id="c-h">٠</b><span>ساعة</span></div>
+    <div class="ny-cell"><b id="c-mi">٠</b><span>دقيقة</span></div>
+    <div class="ny-cell"><b id="c-s">٠</b><span>ثانية</span></div>
+  </div>
+  <p>من يوم ٦ مارس ٢٠٢٦، أول يوم كلام حقيقي بينا، وكل ثانية بتعدي حبي ليكي بيزيد اكتر واكتر.</p>
+
+  <h2>وعودي ليكي ف السنه الجديده</h2>
+  <div class="ny-cards" id="promises"></div>
+
+  <h2>شوية قلش عشان تفكي</h2>
+  <div class="ny-cards" id="jokes"></div>
+
+  <h2 style="text-align: center;">طبعا كنت حابب اخلي المفاجاه دي ليوم راس السنه بس  علشان انا عارف انك مضغوطه ومضايقه الفتره دي ولسا جايه م عند الدكتور حبيت اخفف عنك ع قد ما اقدر واللهي يحبيبتي ❤️
+    <br><br>مش هنتصور صوره زي دي بقا ولا اي😜
+  </h2>
+  <!-- حط صورتكم هنا: ضيف ملف اسمه photo.jpg جنب index.html -->
+  <div class="photo"><img src="photo.jpg" alt="صورتنا" onerror="this.parentNode.style.display='none'"></div>
+
+  <div class="ny-music"><button type="button" id="musicBtn">شغلي الأغنية 🎵</button></div>
+  <p class="closing">بحبك اوي يسوما بعشقك والله ❤️ كل سنة وانتي طيبة يا سوميتي، ٢٠٢٧.</p>
+</div>
+
+<script>
+// ===== الكلام (عدّله زي ما تحب) =====
+var promises=[
+ {t:'وعد رقم ١ 🤝',x:'عمري ما هسيبك. مهما الدنيا دارت بينا، أنا جنبك ومش هتحرك.'},
+ {t:'وعد رقم ٢ 💪',x:'هفضل معاكي في الفرحة وفي التعب، وف ظهرك دايما علي الحلوه والمره هنفضل مع بعض.'},
+ {t:'وعد رقم ٣ 🌸',x:'اوعدك ان ابتسامتك دي اهم حاجه عندي وهعمل اي حاجه علشان متتشالش م علي وشك يروحقلبي'},
+ {t:'وعد رقم ٤ 🎆',x:'٢٠٢٧ هتعدي عليكي وانتي أحلى حاجة حصلتلي، وكل سنة وانتي حبيبتي واكتر واحده انا حبيتها ف حياتي.'}
+];
+var jokes=[
+ {t:'الأولي 🤭',x:'قالوا إن ٢٠٢٧ جاية عشان تاخدك مني. ضحكت، إحنا متفقين إنك ليا أنا بس.'},
+ {t:'التانيه 😜',x:'الأغنية اللي شغالة دي عارف انك بتحبيها علشان كدا حطيتها، وانا كمان عشقتها وحبيتها ع حبك والله.'},
+ {t:'التالته 😌',x:'العداد اللي فوق مش بيعد ثواني، ده بيعد كام مرة فكرت فيكي. بس الموقع مش مستحمل الأرقام دي كلها.'}
+];
+function fill(id,arr){
+  var el=document.getElementById(id);
+  arr.forEach(function(o){
+    var d=document.createElement('div');d.className='ny-card';
+    var a=document.createElement('p');a.className='t';a.textContent=o.t;
+    var b=document.createElement('p');b.textContent=o.x;
+    d.appendChild(a);d.appendChild(b);el.appendChild(d);
+  });
+}
+fill('promises',promises);fill('jokes',jokes);
+
+// ===== العداد: بيبدأ من 6 مارس 2026 =====
+var START=new Date(2026,2,6);
+function ar(n){return n.toLocaleString('ar-EG')}
+function tick(){
+  var now=new Date();
+  var months=(now.getFullYear()-START.getFullYear())*12+(now.getMonth()-START.getMonth());
+  var anchor=new Date(now.getFullYear(),now.getMonth(),START.getDate());
+  if(anchor.getTime()>now.getTime()){months-=1;anchor=new Date(now.getFullYear(),now.getMonth()-1,START.getDate());}
+  var rest=Math.floor((now.getTime()-anchor.getTime())/1000);
+  var days=Math.floor(rest/86400);rest-=days*86400;
+  var hours=Math.floor(rest/3600);rest-=hours*3600;
+  var minutes=Math.floor(rest/60);var seconds=rest-minutes*60;
+  document.getElementById('c-mo').textContent=ar(months);
+  document.getElementById('c-d').textContent=ar(days);
+  document.getElementById('c-h').textContent=ar(hours);
+  document.getElementById('c-mi').textContent=ar(minutes);
+  document.getElementById('c-s').textContent=ar(seconds);
+}
+var cdTimer=null;
+
+// ===== الألعاب النارية =====
+(function(){
+  var canvas=document.getElementById('fw'),ctx=canvas.getContext('2d');
+  var colors=['#ffd166','#ff6b9d','#c084fc','#7dd3fc','#fda4af'],parts=[];
+  function resize(){canvas.width=canvas.clientWidth;canvas.height=canvas.clientHeight}
+  resize();window.addEventListener('resize',resize);
+  function burst(){
+    var x=canvas.width*(0.15+Math.random()*0.7),y=canvas.height*(0.15+Math.random()*0.4);
+    var c=colors[Math.floor(Math.random()*colors.length)];
+    for(var i=0;i<42;i++){
+      var a=(Math.PI*2*i)/42+Math.random()*0.2,s=1+Math.random()*2.2;
+      parts.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:1,color:c});
+    }
+  }
+  burst();setInterval(burst,1100);
+  function loop(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    parts=parts.filter(function(p){return p.life>0});
+    parts.forEach(function(p){
+      p.x+=p.vx;p.y+=p.vy;p.vy+=0.015;p.life-=0.012;
+      ctx.globalAlpha=Math.max(p.life,0);ctx.fillStyle=p.color;
+      ctx.beginPath();ctx.arc(p.x,p.y,2,0,Math.PI*2);ctx.fill();
+    });
+    ctx.globalAlpha=1;requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+})();
+
+// ===== الموسيقى (متولدة في المتصفح، من غير ملفات) =====
+var song = new Audio('song.mp3')
+song.loop = true
+var playing = false
+function startMusic(){
+  song.play()
+  playing = true
+  document.getElementById('musicBtn').textContent = 'لو عايزه توقفي الاغنيه يروحي 🎵'  
+}
+function stopMusic(){
+  song.pause()
+  playing = false
+  document.getElementById('musicBtn').textContent = 'لو عايزه تشغلي الاغنيه يروحي'  
+}
+
+document.getElementById('musicBtn').onclick = function(){
+  playing?stopMusic():startMusic
+}
+
+document.getElementById('openBtn').onclick=function(){
+  this.style.display='none';
+  document.getElementById('afterOpen').style.display='block';
+  document.getElementById('content').style.display='block';
+  tick();cdTimer=setInterval(tick,1000);
+  startMusic();
+};
+</script>
+</body>
+</html>
